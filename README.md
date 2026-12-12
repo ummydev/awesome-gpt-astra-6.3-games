@@ -1,4 +1,4 @@
-# Awesome GPT-6.3 Astra Games
+# Awesome GPT Astra 6.3 Games
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Games](https://img.shields.io/badge/games-54-10a37f) ![Playable](https://img.shields.io/badge/playable_in_browser-54-22c55e) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
