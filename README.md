@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Games](https://img.shields.io/badge/games-54-10a37f) ![Playable](https://img.shields.io/badge/playable_in_browser-54-22c55e) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-### ▶ [Play them all on vibegamer.io → GPT-6.3 Astra games](https://vibegamer.io/model/gpt-6-3-games?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-games)
+### ▶ [Play them all on vibegamer.io → GPT-6.3 Astra games](https://vibegamer.io/model/gpt-astra-6-3-games?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6.3-games)
 
 A curated list of **browser games made with GPT-6.3 Astra**, the model OpenAI released on 11 December 2026 in ChatGPT, Codex and the API. Within a day makers were posting 3D shooters, open worlds, racers and RPGs that Astra built in under an hour, many in a single HTML file with Three.js. Every game here is free to play in a browser, credited to its maker and linked to the post where they shared it.
 
@@ -355,7 +355,7 @@ Games made with other models are in **[awesome-ai-games](https://github.com/ummy
 
 ## Add a game
 
-Open an issue or a pull request with the play link and the post where the maker says it was made with GPT-6.3 Astra. Or submit it on [vibegamer.io](https://vibegamer.io/submit?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-games).
+Open an issue or a pull request with the play link and the post where the maker says it was made with GPT-6.3 Astra. Or submit it on [vibegamer.io](https://vibegamer.io/submit?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-astra-6.3-games).
 
 ## Credits and removal
 
