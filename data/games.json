@@ -204,6 +204,18 @@
   "cover": "assets/covers/citadel-downhill.jpg"
  },
  {
+  "slug": "jeep-pass",
+  "name": "Jeep Pass",
+  "what": "Tow a camper through the snowy switchbacks of a mountain pass.",
+  "maker": "Prasenjit",
+  "maker_handle": "prasenx",
+  "play_url": "https://starknightt.github.io/jeep-pass/",
+  "post_url": "https://x.com/prasenx/status/2131745326801498354",
+  "likes": 440,
+  "page": "https://vibegamer.io/game/jeep-pass",
+  "cover": "assets/covers/jeep-pass.jpg"
+ },
+ {
   "slug": "keyboard-skies",
   "name": "Keyboard Skies",
   "what": "Sprint as a goggled rabbit courier across 15 floating mechanical keyboard courses, building speed with every step.",
@@ -252,6 +264,30 @@
   "cover": "assets/covers/wandering-house.jpg"
  },
  {
+  "slug": "pocketatlas",
+  "name": "Pocket Atlas",
+  "what": "Can you clear Chile in one shot? Play pool on 300 map-shaped tables.",
+  "maker": "yorkeccak",
+  "maker_handle": "yorkeccak",
+  "play_url": "https://pocketatlas.vercel.app/",
+  "post_url": "https://x.com/yorkeccak/status/2131731409853370508",
+  "likes": 259,
+  "page": "https://vibegamer.io/game/pocketatlas",
+  "cover": "assets/covers/pocketatlas.jpg"
+ },
+ {
+  "slug": "pocket-qb",
+  "name": "Pocket QB",
+  "what": "Lead a last-minute drive in this unofficial fan game, unaffiliated with the NFL or its teams.",
+  "maker": "alexbbritton22",
+  "maker_handle": "alexbbritton22",
+  "play_url": "https://pocket-qb-game.weathered-boat-4f14.workers.dev/",
+  "post_url": "https://x.com/alexbbritton22/status/2131802898938102259",
+  "likes": 244,
+  "page": "https://vibegamer.io/game/pocket-qb",
+  "cover": "assets/covers/pocket-qb.jpg"
+ },
+ {
   "slug": "whisker-bay",
   "name": "Whisker Bay",
   "what": "Roam a sun-drenched seaside town as a curious cat—climb rooftops, greet neighbors, collect gold fish, and swim the bay.",
@@ -262,6 +298,18 @@
   "likes": 164,
   "page": "https://vibegamer.io/game/whisker-bay",
   "cover": "assets/covers/whisker-bay.jpg"
+ },
+ {
+  "slug": "skybreak",
+  "name": "Skybreak",
+  "what": "Launch your rival into the air and meet their beam with one of your own.",
+  "maker": "ZryMiller",
+  "maker_handle": "ZryMiller",
+  "play_url": "https://millzach.github.io/skybreak/",
+  "post_url": "https://x.com/ZryMiller/status/2131918853018144772",
+  "likes": 162,
+  "page": "https://vibegamer.io/game/skybreak",
+  "cover": "assets/covers/skybreak.jpg"
  },
  {
   "slug": "stillwater",
@@ -322,6 +370,18 @@
   "likes": 116,
   "page": "https://vibegamer.io/game/caldera-quay",
   "cover": "assets/covers/caldera-quay.jpg"
+ },
+ {
+  "slug": "skyrift-astra",
+  "name": "SKYRIFT",
+  "what": "Race through 22 glowing gates above the waters of Emerald Strait.",
+  "maker": "lucian__03",
+  "maker_handle": "lucian__03",
+  "play_url": "https://skyrift.lucian-sw-kim.chatgpt.site/",
+  "post_url": "https://x.com/lucian__03/status/2131674140650426604",
+  "likes": 112,
+  "page": "https://vibegamer.io/game/skyrift-astra",
+  "cover": "assets/covers/skyrift-astra.jpg"
  },
  {
   "slug": "break",
@@ -682,6 +742,18 @@
   "likes": null,
   "page": "https://vibegamer.io/game/cloudcrest-valley",
   "cover": "assets/covers/cloudcrest-valley.jpg"
+ },
+ {
+  "slug": "dino-run",
+  "name": "Dino Run",
+  "what": "Jump the first cactus and watch a pixel dinosaur’s desert run turn into a neon fever dream.",
+  "maker": "anatoli_o",
+  "maker_handle": "anatoli_o",
+  "play_url": "https://cllassroom.app/",
+  "post_url": "https://x.com/anatoli_o/status/2131902565675884678",
+  "likes": null,
+  "page": "https://vibegamer.io/game/dino-run",
+  "cover": "assets/covers/dino-run.jpg"
  },
  {
   "slug": "everything-eater-3d",
